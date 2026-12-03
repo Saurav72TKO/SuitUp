@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saurav Store</title>
+    <link rel="stylesheet" href="./src/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="./index.html"><h2 class="shop-name">Saurav Store</h2></a>
+      <a href="./cart.html">
+        <div class="cart-container">
+          <i class="fa-solid fa-cart-shopping cart"></i>
+          <span class="cart-amount" id="cart-amount">00</span>
+        </div>
+      </a>
+    </nav>
+
+    <!-- Hero section -->
+    <section class="hero">
+      <h1>Clothes that fit your style</h1>
+      <p>Shirts, t-shirts and suits at simple prices.</p>
+      <a href="#shop" class="hero-btn">Shop now</a>
+    </section>
+
+    <!-- Shop: the items are added here by main.js -->
+    <div class="shop-container">
+      <div class="shop" id="shop"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 Saurav Store. All rights reserved.</p>
+      <p>Made by Saurav</p>
+    </footer>
+
+    <script src="./src/data.js"></script>
+    <script src="./src/main.js"></script>
+  </body>
+</html>
