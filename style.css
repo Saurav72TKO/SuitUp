@@ -1,0 +1,329 @@
+/* ---------- Basic setup ---------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --border-radus-sm: 5px;
+  --border-radus-m: 10px;
+  --linear-gradient: linear-gradient(darkgrey, lightgrey);
+}
+
+html {
+  scroll-behavior: smooth; /* smooth scroll for the "Shop now" button */
+}
+
+/* min-height + flex keeps the footer at the bottom on short pages */
+body {
+  font-family: "Roboto Slab", serif;
+  background-color: aliceblue;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+p {
+  color: darkslategray;
+}
+
+/* ---------- Navbar ---------- */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  padding-bottom: 0.75rem;
+  background-color: cadetblue;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.shop-name {
+  color: gold;
+}
+
+.cart-container {
+  position: relative;
+  background-color: aliceblue;
+  padding: 0.5rem;
+  border-radius: var(--border-radus-m);
+}
+
+.cart {
+  font-size: 1.5rem;
+}
+
+.cart-amount {
+  position: absolute;
+  top: -25%;
+  right: -15%;
+  font-size: 1rem;
+  background-color: red;
+  color: aliceblue;
+  padding: 0.1rem 0.25rem;
+  border-radius: var(--border-radus-sm);
+}
+
+/* ---------- Hero section ---------- */
+
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: linear-gradient(cadetblue, darkslategrey);
+  color: aliceblue;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  color: aliceblue;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: gold;
+  color: darkslategrey;
+  font-weight: bold;
+  border-radius: var(--border-radus-m);
+}
+
+.hero-btn:hover {
+  background-color: darkorange;
+}
+
+/* ---------- Shop grid ---------- */
+
+.shop-container {
+  max-width: 900px;
+  width: 90%;
+  margin: 2rem auto;
+}
+
+.shop {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+  justify-content: center;
+  row-gap: 1.5rem;
+  column-gap: 1rem;
+  scroll-margin-top: 5rem; /* so the sticky navbar does not cover the items */
+}
+
+.item {
+  border: 2px solid darkslategrey;
+  border-radius: var(--border-radus-sm);
+  padding: 0.75rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+  text-align: center;
+  background: var(--linear-gradient);
+  transition: all 0.25s ease-in-out;
+}
+
+.item:hover {
+  transform: translate(0px, -2px);
+  box-shadow: 0px 3px 1px rgba(0, 0, 0, 0.75);
+}
+
+.item-name {
+  text-transform: capitalize;
+}
+
+.image-container img {
+  width: 90%;
+  border: 1px solid black;
+  border-radius: var(--border-radus-sm);
+}
+
+.price-quantity {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-inline: 0.5rem;
+}
+
+.price-quantity h2 {
+  background-color: aliceblue;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--border-radus-m);
+}
+
+/* Make the "$" sign big and golden */
+.price-quantity h2::first-letter {
+  color: gold;
+  font-weight: bold;
+  font-size: 1.75rem;
+  text-shadow: 1px 1px 2px navy;
+}
+
+/* ---------- Plus / minus buttons (used on both pages) ---------- */
+
+.buttons {
+  display: flex;
+  width: 50%;
+  align-items: center;
+  justify-content: space-around;
+  cursor: pointer;
+}
+
+.minus,
+.plus {
+  font-size: 1.5rem;
+}
+
+.minus {
+  color: red;
+}
+
+.plus {
+  color: green;
+}
+
+.minus:active,
+.plus:active {
+  transform: scale(1.25);
+}
+
+.quantity {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+/* ---------- Cart page ---------- */
+
+.text-center {
+  text-align: center;
+  margin: 1rem auto;
+}
+
+.home-btn,
+.checkout-btn,
+.clear-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: var(--border-radus-m);
+  margin: 0.5rem 0.25rem 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.home-btn {
+  background-color: gold;
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: gold;
+  color: darkslategrey;
+  font-weight: bold;
+  border-radius: var(--border-radus-m);
+}
+
+.home-btn:hover {
+  background-color: darkorange;
+}
+
+.checkout-btn {
+  background-color: green;
+  color: aliceblue;
+}
+
+.clear-btn {
+  background-color: red;
+  color: aliceblue;
+}
+
+.shopping-cart {
+  width: 90%;
+  max-width: 500px;
+  margin: 0 auto 3rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.cart-item {
+  border: 2px solid darkslategrey;
+  border-radius: var(--border-radus-sm);
+  display: flex;
+  padding: 0.25rem;
+  background: linear-gradient(to right, darkgrey, lightgrey);
+}
+
+.cart-item img {
+  max-width: 40%;
+  object-fit: cover;
+}
+
+.details {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.title-price-x {
+  display: flex;
+  font-size: 1.2rem;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  gap: 1rem;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* The price (second <p>) gets a light background and a golden "$" */
+.title-price-x p:nth-child(2) {
+  background-color: aliceblue;
+  padding: 0.2rem 0.25rem;
+  border-radius: var(--border-radus-sm);
+  white-space: nowrap; /* add this */
+  flex-shrink: 0; /* add this */
+}
+
+.title-price-x p:nth-child(2)::first-letter {
+  color: gold;
+  font-weight: bold;
+  font-size: 1.25rem;
+  text-shadow: 1px 1px 2px navy;
+}
+
+.fa-trash {
+  color: brown;
+  /* margin-left: auto; */
+  cursor: pointer;
+  flex-shrink: 0; /* add this */
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+  margin-top: auto; /* pushes the footer to the bottom of the page */
+  padding: 1.5rem 1rem;
+  text-align: center;
+  background-color: cadetblue;
+}
+
+.footer p {
+  color: aliceblue;
+}

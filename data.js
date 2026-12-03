@@ -1,0 +1,73 @@
+// All the products in the store
+let shopItemData = [
+  {
+    id: 1,
+    name: "casual shirt",
+    description: "Soft green casual shirt with a chest pocket.",
+    price: 45,
+    image: "images/img-1.jpg",
+  },
+  {
+    id: 2,
+    name: "formal shirt",
+    description: "Smart formal shirt, ready for the office.",
+    price: 100,
+    image: "images/img-2.jpg",
+  },
+  {
+    id: 3,
+    name: "t-shirt",
+    description: "Plain white cotton t-shirt for everyday wear.",
+    price: 25,
+    image: "images/img-3.jpg",
+  },
+  {
+    id: 4,
+    name: "formal suit",
+    description: "Grey formal suit with a sharp, tailored fit.",
+    price: 300,
+    image: "images/img-4.jpg",
+  },
+  {
+    id: 5,
+    name: "white shirt",
+    description: "Crisp white cotton shirt for work or special days.",
+    price: 55,
+    image: "images/img-5.jpg",
+  },
+  {
+    id: 6,
+    name: "knit sweater",
+    description: "Warm maroon cable-knit sweater for cold days.",
+    price: 70,
+    image: "images/img-6.jpg",
+  },
+  {
+    id: 7,
+    name: "formal trousers",
+    description: "Black straight-fit trousers with a clean finish.",
+    price: 60,
+    image: "images/img-7.jpg",
+  },
+  {
+    id: 8,
+    name: "navy blazer",
+    description: "Classic navy blazer that dresses up any outfit.",
+    price: 180,
+    image: "images/img-8.jpg",
+  },
+  {
+    id: 9,
+    name: "linen shirt",
+    description: "Light beige linen shirt with two chest pockets.",
+    price: 50,
+    image: "images/img-9.jpg",
+  },
+  {
+    id: 10,
+    name: "grey suit",
+    description: "Dark grey two-piece suit, jacket and trousers.",
+    price: 350,
+    image: "images/img-10.jpg",
+  },
+];
